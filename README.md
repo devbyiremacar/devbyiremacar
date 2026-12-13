@@ -8,7 +8,7 @@
 - **Automation:** Google Apps Script, Google Sheets
 
 ### Projects
-- **[puantaj-sistemi](https://github.com/devbyiremacar/puantaj-sistemi)** – Timesheet web app for 50 university units and 515 part-time student workers (Google Apps Script + Sheets). Version 1 of the system, which I built on my own initiative: hashed passwords, login lockout, concurrent-write safety, rule checks and an audit log. Together with the university's Digital Transformation Office team, which I'm a member of, it was turned into a web platform now in official use on the campus site.
+- **[puantaj-sistemi](https://github.com/devbyiremacar/puantaj-sistemi)** – Timesheet web app for 50 university units and 515 part-time student workers (Google Apps Script + Sheets). Version 1 of the system, which I built on my own initiative: hashed passwords, login lockout, concurrent-write safety, rule checks and an audit log. Through this project I joined the university's Digital Transformation Office team, and together we turned it into a web platform now in official use on the campus site.
 - **Mahallem** – Neighbourhood marketplace built with ASP.NET Core Web API and SQL Server during my software internship at BİLTAŞ *(repo coming soon)*.
 - **Senior project (in progress)** – Hair style transfer with image processing.
 
