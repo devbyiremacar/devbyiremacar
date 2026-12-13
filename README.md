@@ -9,7 +9,7 @@
 
 ### Projects
 - **[puantaj-sistemi](https://github.com/devbyiremacar/puantaj-sistemi)** – Timesheet web app for 50 university units and 515 part-time student workers (Google Apps Script + Sheets). Version 1 of the system, which I built on my own initiative: hashed passwords, login lockout, concurrent-write safety, rule checks and an audit log. Through this project I joined the university's Digital Transformation Office team, and together we turned it into a web platform now in official use on the campus site.
-- **Mahallem** – Neighbourhood marketplace built with ASP.NET Core Web API and SQL Server during my software internship at BİLTAŞ *(repo coming soon)*.
+- **[mahallem](https://github.com/devbyiremacar/mahallem)** – Neighbourhood marketplace from my software internship at BİLTAŞ: SQL Server schema and stored procedures with location filters, HTML/CSS/JS frontend ([live demo](https://devbyiremacar.github.io/mahallem/frontend/)).
 - **Senior project (in progress)** – Hair style transfer with image processing.
 
 ### Experience
